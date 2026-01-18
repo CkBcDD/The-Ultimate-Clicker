@@ -1,0 +1,12 @@
+[project]
+name = "the-ultimate-clicker"
+version = "0.1.0"
+description = "A powerful auto-clicker with flexible configuration support"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "cffi>=2.0.0",
+    "pyside6>=6.10.1",
+    "pyyaml>=6.0.0",
+    "pynput>=1.7.0",
+]
