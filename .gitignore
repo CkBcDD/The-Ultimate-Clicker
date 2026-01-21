@@ -219,3 +219,6 @@ __marimo__/
 # PROJECT-SPECIFIC IGNORES #
 ############################
 config.yaml
+
+*.exe
+*.pdb

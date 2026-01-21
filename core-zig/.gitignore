@@ -1,0 +1,8 @@
+.zig-cache/
+zig-out/
+*.o
+
+##########################
+# PROJECT-SPECIFIC FILES #
+##########################
+core_cli.old/
